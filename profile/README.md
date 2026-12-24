@@ -66,7 +66,7 @@
       <p>&emsp;<a href="https://github.com/xynova-tech/DexDojo"><ins>Repository</ins></a> · <a href="https://dexdojo.ai"><ins>Official Website</ins></a></p>
     </td>
 <td width="360" align="center" valign="middle">
-      <a href="https://github.com/xynova-tech/DexDojo"><img src="assets/dexdojo-technology-upload.png" width="280" align="middle" alt="DexDojo"></a>
+      <a href="https://github.com/xynova-tech/DexDojo"><img src="assets/dexdojo-research.gif" width="280" align="middle" alt="DexDojo"></a>
     </td>
 </tr>
 </tbody>
