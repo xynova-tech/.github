@@ -60,13 +60,13 @@
 <tbody>
 <tr>
 <td width="640" align="left" valign="middle">
-      <h3>&emsp;<a href="https://dexdojo.ai"><ins>DexDojo</ins></a></h3>
-      <p>&emsp;统一仿真评测，让灵巧操作能力可复现、可比较。</p>
-      <p>&emsp;<sub>灵巧操作基准评测体系</sub></p>
-      <p>&emsp;<a href="https://dexdojo.ai"><ins>Official Website</ins></a> · <a href="https://github.com/xynova-tech/DexDojo"><ins>Repository</ins></a></p>
+      <h3>&emsp;<a href="https://github.com/xynova-tech/DexDojo"><ins>DexDojo</ins></a></h3>
+      <p>&emsp;Unified simulation benchmarks for reproducible, comparable dexterous manipulation.</p>
+      <p>&emsp;<sub>Dexterous Manipulation Benchmark Suite</sub></p>
+      <p>&emsp;<a href="https://github.com/xynova-tech/DexDojo"><ins>Repository</ins></a> · <a href="https://dexdojo.ai"><ins>Official Website</ins></a></p>
     </td>
 <td width="360" align="center" valign="middle">
-      <a href="https://dexdojo.ai"><img src="assets/dexdojo-technology-upload.png" width="280" align="middle" alt="DexDojo"></a>
+      <a href="https://github.com/xynova-tech/DexDojo"><img src="assets/dexdojo-technology-upload.png" width="280" align="middle" alt="DexDojo"></a>
     </td>
 </tr>
 </tbody>
