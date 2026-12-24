@@ -54,6 +54,24 @@
 </tbody>
 </table>
 
+## Research
+
+<table width="100%">
+<tbody>
+<tr>
+<td width="640" align="left" valign="middle">
+      <h3>&emsp;<a href="https://github.com/xynova-tech/DexDojo"><ins>DexDojo</ins></a></h3>
+      <p>&emsp;Unified Evaluation. Reproducible Dexterity.</p>
+      <p>&emsp;<sub>Dexterous Manipulation Benchmark Suite</sub></p>
+      <p>&emsp;<a href="https://github.com/xynova-tech/DexDojo"><ins>Repository</ins></a> · <a href="https://dexdojo.ai"><ins>Official Website</ins></a></p>
+    </td>
+<td width="360" align="center" valign="middle">
+      <a href="https://github.com/xynova-tech/DexDojo"><img src="assets/dexdojo-research.gif" width="280" align="middle" alt="DexDojo"></a>
+    </td>
+</tr>
+</tbody>
+</table>
+
 ## Getting Started
 
 1. **Pick your product** — open its repository above
@@ -67,6 +85,5 @@
   <img src="assets/icon-docs.svg" width="18" alt=""> &nbsp; <strong>Documentation</strong> — <a href="https://docs.xynova.com.cn/"><ins>docs.xynova.com.cn</ins></a><br>
   <img src="assets/icon-contact.svg" width="18" alt=""> &nbsp; <strong>Technical support</strong> — <a href="mailto:contact-us@xynova.tech"><ins>contact-us@xynova.tech</ins></a>
 </p>
-
 
 <sub>© Xynova — Building the future of dexterous manipulation.</sub>
