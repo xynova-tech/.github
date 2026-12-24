@@ -54,7 +54,7 @@
 </tbody>
 </table>
 
-## Technology
+## Research
 
 <table width="100%">
 <tbody>
