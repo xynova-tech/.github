@@ -61,7 +61,7 @@
 <tr>
 <td width="640" align="left" valign="middle">
       <h3>&emsp;<a href="https://github.com/xynova-tech/DexDojo"><ins>DexDojo</ins></a></h3>
-      <p>&emsp;Unified Evaluation. Reproducible Dexterity.</p>
+      <p>&emsp;Unified Evaluation, Reproducible Dexterity.</p>
       <p>&emsp;<sub>Dexterous Manipulation Benchmark Suite</sub></p>
       <p>&emsp;<a href="https://github.com/xynova-tech/DexDojo"><ins>Repository</ins></a> · <a href="https://dexdojo.ai"><ins>Official Website</ins></a></p>
     </td>
